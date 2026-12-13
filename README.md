@@ -18,7 +18,10 @@
 
 ---
 
-## ✦ About me
+## 🌿 About me
+
+<img align="right" src="./about-me.png" width="38%" alt="My cozy coding space" />
+
 
 I'm a Systems Engineering student from El Salvador, with four years of university studies completed.
 

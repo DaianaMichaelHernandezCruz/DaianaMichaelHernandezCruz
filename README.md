@@ -103,3 +103,42 @@ Soy **Junior Software Developer** de El Salvador, enfocada en el desarrollo de a
 </table>
 
 ---
+## 🌷 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 Tienda Mely
+
+**Full Stack · Cliente real**
+
+Sistema web de gestión comercial, inventario y ventas.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
+
+🔒 Repositorio privado
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎟️ TicketBengoa
+
+**Full Stack · Proyecto académico**
+
+Sistema web de gestión de conciertos, reservaciones y boletos digitales con QR.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+🤝 Desarrollo colaborativo
+
+</td>
